@@ -115,6 +115,26 @@ button[type="submit"]{
 button[type="submit"]:hover{ background:var(--amber-hover); }
 button:disabled{ opacity:0.5; cursor:not-allowed; }
 
+/* Link con apariencia de botón primario (ej. CTA del hero) */
+.cta-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  height:46px;
+  padding:0 28px;
+  background:var(--amber);
+  color:var(--amber-dark);
+  border:none;
+  border-radius:8px;
+  font-size:15px;
+  font-weight:600;
+  font-family:inherit;
+  text-decoration:none;
+  cursor:pointer;
+  transition:background .15s;
+}
+.cta-btn:hover{ background:var(--amber-hover); color:var(--amber-dark); }
+
 /* ── Integrantes — siempre en una sola fila ────────────────── */
 .members-row{
   display:flex;

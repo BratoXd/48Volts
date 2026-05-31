@@ -1,4 +1,4 @@
-import { Button } from '../components/Button'
+import { Link } from 'react-router-dom'
 import { Container } from '../components/Container'
 import { PageSection } from '../components/PageSection'
 
@@ -9,29 +9,16 @@ export default function Landing() {
       <section className="hero">
         <Container>
           <div className="hero-content">
-            <p className="hero-eyebrow">Ciudad de México</p>
             <h1 className="hero-wordmark">48 Volts</h1>
             <p className="hero-tagline">
-              Grabaciones en vivo. Sin filtros, sin playback, sin mentiras.
+              Una toma. Sin filtros, sin playback, sin mentiras.
             </p>
-            <Button as="link" href="/agendar" variant="primary" size="lg">
+            <Link to="/agendar" className="cta-btn">
               Agenda tu sesión
-            </Button>
+            </Link>
           </div>
         </Container>
       </section>
-
-      {/* El formato */}
-      <PageSection id="formato">
-        <Container>
-          <div className="section-header">
-            <h2>El formato</h2>
-          </div>
-          <div className="placeholder-block">
-            <p>Copy del formato — próximamente.</p>
-          </div>
-        </Container>
-      </PageSection>
 
       {/* Sesiones */}
       <PageSection id="sesiones" className="page-section--alt">
@@ -42,11 +29,11 @@ export default function Landing() {
           <div className="sessions-grid">
             <div className="placeholder-card">
               <div className="placeholder-card__thumb" />
-              <p className="placeholder-card__label">Sesión 01 — próximamente</p>
+              <p className="placeholder-card__label">Broken System — próximamente</p>
             </div>
             <div className="placeholder-card">
               <div className="placeholder-card__thumb" />
-              <p className="placeholder-card__label">Sesión 02 — próximamente</p>
+              <p className="placeholder-card__label">Morfy Band — próximamente</p>
             </div>
           </div>
         </Container>
@@ -59,7 +46,7 @@ export default function Landing() {
             <h2>Próximos lanzamientos</h2>
           </div>
           <div className="placeholder-block">
-            <p>Bandas confirmadas — próximamente.</p>
+            <p>Amuntuna — próximamente.</p>
           </div>
         </Container>
       </PageSection>
