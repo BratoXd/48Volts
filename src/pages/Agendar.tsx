@@ -205,15 +205,10 @@ export default function Agendar() {
   return (
     <div>
       <h1>Agenda tu sesión</h1>
-      <p className="form-intro">
-        Cuéntanos de tu banda y armamos tu sesión en vivo.
-      </p>
-
+ 
       <form onSubmit={handleSubmit} noValidate>
 
-        {/* ── La banda ── */}
-        <h2>La banda</h2>
-
+ 
         <label htmlFor="band_name">Nombre de la banda *</label>
         <input
           id="band_name"
@@ -264,9 +259,7 @@ export default function Agendar() {
           + Agregar integrante
         </button>
 
-        {/* ── Su música ── */}
-        <h2>Su música</h2>
-
+ 
         <label htmlFor="music_link">Link a su música</label>
         <input
           id="music_link"
@@ -302,10 +295,7 @@ export default function Agendar() {
           onChange={e => setField('social_youtube', e.target.value)}
           placeholder="Canal o link"
         />
-
-        {/* ── La sesión ── */}
-        <h2>La sesión</h2>
-
+ 
         <label htmlFor="session_type">Tipo de sesión</label>
         <select
           id="session_type"
@@ -353,10 +343,7 @@ export default function Agendar() {
           ¿Están dispuestos a compartir el contenido en sus redes?
         </label>
 
-        {/* ── Contacto ── */}
-        <h2>Contacto</h2>
-        <p className="section-hint">Al menos uno de los dos.</p>
-
+ 
         <label htmlFor="contact_email">Email</label>
         <input
           id="contact_email"
