@@ -28,6 +28,7 @@ CREATE TABLE session_requests (
   social_links     jsonb,
   audience_size    text,
   preferred_dates  text,
+  session_type     text CHECK (session_type IN ('Live Session','EP','Disco')),
   num_songs        int,
   willing_to_share bool,
   contact_email    text,
