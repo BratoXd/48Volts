@@ -1,23 +1,19 @@
 import { Outlet } from 'react-router-dom'
+import Header from './Header'
 
 export default function Layout() {
   return (
     <div className="app">
-      <header className="site-header">
-        <span className="brand">48 Volts</span>
-      </header>
+      <Header />
 
       <main className="site-main">
         <Outlet />
       </main>
 
       <footer className="site-footer">
-        <div className="social-icons">
-          {/* slots para íconos de redes — se llenan en módulos futuros */}
-          <span className="icon-slot" />
-          <span className="icon-slot" />
-          <span className="icon-slot" />
-        </div>
+        <p className="footer-copy">
+          © {new Date().getFullYear()} 48 Volts
+        </p>
       </footer>
     </div>
   )

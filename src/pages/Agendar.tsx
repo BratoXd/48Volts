@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { supabase } from '../lib/supabaseClient'
+import { Button } from '../components/Button'
 
 // ── Tipos ──────────────────────────────────────────────────────
 interface Member {
@@ -200,7 +201,7 @@ export default function Agendar() {
 
   // ── Formulario ───────────────────────────────────────────────
   return (
-    <div className="form-page">
+    <div className="form-container form-page">
       <h1>Agenda tu sesión</h1>
       <p className="form-intro">
         Llena el form y te contactamos. Sin compromiso todavía — solo queremos conocerlos.
@@ -263,9 +264,9 @@ export default function Agendar() {
                 )}
               </div>
             ))}
-            <button type="button" className="btn-secondary" onClick={addMember}>
+            <Button type="button" variant="ghost" size="md" onClick={addMember}>
               + Agregar integrante
-            </button>
+            </Button>
           </div>
         </section>
 
@@ -426,14 +427,15 @@ export default function Agendar() {
               placeholder="Tu código"
               className="discount-input"
             />
-            <button
+            <Button
               type="button"
-              className="btn-secondary"
+              variant="ghost"
+              size="md"
               disabled={discountStatus === 'loading' || !discountCode.trim()}
               onClick={applyDiscount}
             >
               {discountStatus === 'loading' ? '...' : 'Aplicar'}
-            </button>
+            </Button>
           </div>
 
           {discountStatus === 'valid' && (
@@ -457,13 +459,14 @@ export default function Agendar() {
           </p>
         )}
 
-        <button
+        <Button
           type="submit"
-          className="btn-primary"
+          variant="primary"
+          size="lg"
           disabled={submitStatus === 'loading'}
         >
           {submitStatus === 'loading' ? 'Enviando...' : 'Enviar solicitud'}
-        </button>
+        </Button>
 
       </form>
     </div>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>48 Volts — Referencia de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAFAF8; --surface:#FFFFFF; --text:#111111; --muted:#6B6B68;
+    --border:#DEDCD4; --hairline:#EFEEE9; --amber:#EF9F27; --amber-dark:#412402; --amber-hover:#E6920F;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .app{max-width:720px;margin:32px auto;background:var(--surface);border:1px solid var(--hairline);border-radius:16px;overflow:hidden}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--hairline);flex-wrap:wrap;gap:12px}
+  .wordmark{display:flex;align-items:flex-end;gap:6px}
+  .wordmark .num{font-size:28px;font-weight:600;letter-spacing:-0.5px}
+  .wordmark .bolt{font-size:24px;color:var(--amber);padding-bottom:2px}
+  .wordmark .tag{font-size:12px;letter-spacing:3px;color:var(--muted);padding-bottom:5px;margin-left:4px}
+  .nav{display:flex;align-items:center;gap:18px}
+  .nav a{font-size:14px;color:var(--muted);text-decoration:none}
+  .nav a.active{color:var(--text);font-weight:500}
+  .social{display:flex;gap:12px;margin-left:4px;color:var(--muted)}
+  .social i{font-size:18px}
+  .body{max-width:440px;margin:0 auto;padding:40px 24px 48px}
+  h1{font-size:26px;font-weight:600;letter-spacing:-0.3px;margin:0 0 8px}
+  .sub{font-size:15px;color:var(--muted);line-height:1.6;margin:0 0 30px}
+  label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+  input{width:100%;height:44px;border:1px solid var(--border);border-radius:8px;padding:0 14px;font-size:15px;font-family:inherit;background:#fff;color:var(--text);outline:none;margin-bottom:18px;transition:border-color .15s, box-shadow .15s}
+  input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(239,159,39,.18)}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;background:#EAF3DE;color:#3B6D11;padding:5px 11px;border-radius:8px}
+  .btn{width:100%;height:46px;background:var(--amber);color:var(--amber-dark);border:none;border-radius:8px;font-weight:600;font-size:15px;font-family:inherit;cursor:pointer;margin-top:28px;transition:background .15s}
+  .btn:hover{background:var(--amber-hover)}
+  .caption{max-width:720px;margin:0 auto 4px;padding:0 8px;font-size:12px;color:#9A9A95}
+</style>
+</head>
+<body>
+<div class="caption">Referencia de diseño — 48 Volts (Claude Code: igualar a esto)</div>
+<div class="app">
+  <div class="topbar">
+    <div class="wordmark">
+      <span class="num">4</span><i class="ti ti-bolt bolt"></i><span class="num">8</span>
+      <span class="tag">volts studio</span>
+    </div>
+    <div class="nav">
+      <a href="#">Inicio</a>
+      <a href="#">Sesiones</a>
+      <a href="#" class="active">Agenda</a>
+      <span class="social"><i class="ti ti-brand-instagram"></i><i class="ti ti-brand-tiktok"></i><i class="ti ti-brand-youtube"></i></span>
+    </div>
+  </div>
+  <div class="body">
+    <h1>Agenda tu sesión</h1>
+    <p class="sub">Cuéntanos de tu banda y armamos tu sesión en vivo.</p>
+
+    <label>Nombre de la banda</label>
+    <input type="text" placeholder="Los Voltios" />
+
+    <label>Género</label>
+    <input type="text" placeholder="Pop rock" />
+
+    <label>Link a su música</label>
+    <input type="text" placeholder="Spotify, YouTube…" />
+
+    <label>Fecha tentativa</label>
+    <input type="text" placeholder="Segunda quincena de junio" />
+
+    <label>Contacto (WhatsApp / correo)</label>
+    <input type="text" placeholder="55…" />
+
+    <label>¿Tienes un código?</label>
+    <input type="text" value="VICTOR100" style="margin-bottom:10px" />
+    <span class="pill"><i class="ti ti-check"></i> −100% aplicado · sesión de cortesía</span>
+
+    <button class="btn">Enviar solicitud</button>
+  </div>
+</div>
+</body>
+</html>
